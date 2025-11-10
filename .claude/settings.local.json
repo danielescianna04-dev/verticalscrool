@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo start --tunnel)",
+      "Bash(timeout:*)",
+      "Bash(taskkill:*)",
+      "Bash(ping:*)",
+      "Bash(npx expo start:*)",
+      "Bash(npm install)",
+      "Bash(if not exist \"c:\\Users\\rivas\\Desktop\\prova\\.expo\" mkdir \"c:\\Users\\rivas\\Desktop\\prova\\.expo\")",
+      "Bash(npm start)",
+      "Bash(npm install:*)",
+      "Bash(npx expo install:*)",
+      "Bash(npx expo run:android:*)",
+      "Bash(adb devices:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "vertical-page-scroll",
+    "slug": "vertical-page-scroll",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vertical.pagescroll"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.vertical.pagescroll"
+    },
+    "plugins": [
+      [
+        "expo-dev-client"
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3fb6776a-6f35-485c-8a08-055a40c58646"
+      }
+    }
+  }
+}
