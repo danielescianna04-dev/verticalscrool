@@ -12,7 +12,10 @@
       "Bash(npm install:*)",
       "Bash(npx expo install:*)",
       "Bash(npx expo run:android:*)",
-      "Bash(adb devices:*)"
+      "Bash(adb devices:*)",
+      "Bash(eas build:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
     ],
     "deny": [],
     "ask": []
